@@ -15,7 +15,7 @@ This repo is set up so each teammate can spawn [Murmur](https://docs.murmur.dev/
    ```
 
    In the browser: sign in with GitHub, choose this organization, select Allow access.
-3. Spawn agents into the team workspace (name in `.murmur/murmur.yaml` once it exists).
+3. Spawn agents into the team workspace `sundai-hack-154` (set in `.murmur/murmur.yaml`).
 
 The Murmur CLI has no native Windows build. On Windows use the remote MCP server above, or install the CLI inside WSL.
 
