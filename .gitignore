@@ -1,0 +1,15 @@
+# Murmur local credential overlays (never commit)
+.murmur/murmur.local.yaml
+.murmur/murmur.*.local.yaml
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Common build output
+node_modules/
+__pycache__/
+.venv/
+dist/
+target/
